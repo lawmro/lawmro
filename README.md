@@ -26,4 +26,4 @@ Barcelona, Spain · BBA @ ESERP Business & Law School · EN / FR / ES (Native)
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/lawrence-moreno-bcn/)
+[Interactive CLI Site](https://lawrence-moreno.vercel.app) · [LinkedIn](https://www.linkedin.com/in/lawrence-moreno-bcn/)
